@@ -5,4 +5,4 @@
 <br>
 
 ### 진행 상황
-- [1주차: 9/3~9/4](#1주차)
+- [1주차: 9/3~9/4](https://github.com/SCH-code-test-study/code-test-study/wiki/1주차)
