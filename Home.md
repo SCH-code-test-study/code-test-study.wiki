@@ -6,3 +6,4 @@
 
 ### 진행 상황
 - [1주차: 9/3~9/4](https://github.com/SCH-code-test-study/code-test-study/wiki/1주차)
+- [2주차: 9/5~9/11](https://github.com/SCH-code-test-study/code-test-study/wiki/2주차)
